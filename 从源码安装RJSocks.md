@@ -1,6 +1,6 @@
 环境要求
  - [Golang 1.9以上版本](https://golang.org/project/)
- - [GoPacket](https://github.com/google/gopacket)
+ - [GoPacket](https://github.com/google/gopacket) 安装步骤可参考http://www.cnblogs.com/tr3e/p/7137089.html
  - [WinPcap 4.1.0以上版本](https://www.winpcap.org/install/default.htm)
 
 install.sh
